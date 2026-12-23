@@ -1,0 +1,45 @@
+body {
+            background-color: #09090b;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            color: #f43f5e;
+            margin-bottom: 25px;
+        }
+        .movie-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 600px;
+        }
+        .movie-card {
+            background-color: #18181b;
+            border-left: 5px solid #3f3f46;
+            padding: 15px 20px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .movie-info h3 {
+            margin: 0 0 5px 0;
+            font-size: 18px;
+        }
+        .movie-info p {
+            margin: 0;
+            color: #a1a1aa;
+            font-size: 14px;
+        }
+        .rating-box {
+            font-weight: bold;
+            font-size: 16px;
+            padding: 6px 12px;
+            border-radius: 6px;
+            background-color: #27272a;
+        }
