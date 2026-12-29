@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Weather App</title>
+    <link rel="stylesheet" href="weather-app.css">
+</head>
+<body>
+    <div class="weather-card">
+        <h2>🌤️ Live Weather App</h2>
+        <select id="citySelect">
+            <option value="27.23,79.02">Mainpuri, UP</option>
+            <option value="28.61,77.21">Delhi</option>
+            <option value="26.85,80.95">Lucknow, UP</option>
+            <option value="19.08,72.88">Mumbai, Maharashtra</option>
+            <option value="26.91,75.79">Jaipur, Rajasthan</option>
+        </select>
+        <div id="temp">-- °C</div>
+        <div class="details">
+            <span id="humidity">💧 Humidity: --%</span>
+            <span id="wind">💨 Wind: -- km/h</span>
+        </div>
+        <button id="refreshBtn">Check Live Weather</button>
+    </div>
+
+    <script src="weather-app.js"></script>
+</body>
+</html>
+
+
